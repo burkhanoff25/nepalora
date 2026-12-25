@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5b8fc9"/>
+      <stop offset="0.6" stop-color="#8fb8de"/>
+      <stop offset="1" stop-color="#dbe9f6"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="900" fill="url(#g)"/>
+  <path d="M0 900 L140 560 L260 660 L420 300 L560 620 L680 480 L800 600 L800 900Z" fill="#2c3e5c"/>
+  <circle cx="400" cy="640" r="34" fill="#0b0d12" fill-opacity=".7"/>
+  <rect x="368" y="672" width="64" height="90" rx="20" fill="#0b0d12" fill-opacity=".7"/>
+  <rect x="30" y="30" width="740" height="840" fill="none" stroke="#fff" stroke-opacity=".5" stroke-dasharray="12 10" stroke-width="2"/>
+  <text x="400" y="110" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="34" fill="#0b0d12" fill-opacity=".8" letter-spacing="4">PLACEHOLDER</text>
+  <text x="400" y="150" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="24" fill="#0b0d12" fill-opacity=".65">Sayohatchi rasmi — 800 × 900</text>
+</svg>

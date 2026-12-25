@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1d3b5c"/>
+      <stop offset="1" stop-color="#7fb0d9"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#g)"/>
+  <path d="M0 1000 L150 620 L280 720 L420 400 L560 680 L700 540 L800 660 L800 1000Z" fill="rgba(255,255,255,.22)"/>
+  <path d="M0 1000 L200 820 L380 900 L620 780 L800 860 L800 1000Z" fill="rgba(0,0,0,.35)"/>
+  <rect x="30" y="30" width="740" height="940" fill="none" stroke="#fff" stroke-opacity=".35" stroke-dasharray="12 10" stroke-width="2"/>
+  <text x="400" y="120" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="34" fill="#fff" fill-opacity=".9" letter-spacing="4">PLACEHOLDER</text>
+  <text x="400" y="165" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="24" fill="#fff" fill-opacity=".75">Annapurna yo'li — 800 × 1000</text>
+</svg>

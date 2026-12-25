@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f2747"/>
+      <stop offset="1" stop-color="#4c7bb8"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#g)"/>
+  <path d="M0 1000 L180 560 L300 680 L460 320 L580 600 L680 500 L800 640 L800 1000Z" fill="rgba(255,255,255,.22)"/>
+  <path d="M0 1000 L240 780 L400 860 L600 720 L800 830 L800 1000Z" fill="rgba(0,0,0,.35)"/>
+  <rect x="30" y="30" width="740" height="940" fill="none" stroke="#fff" stroke-opacity=".35" stroke-dasharray="12 10" stroke-width="2"/>
+  <text x="400" y="120" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="34" fill="#fff" fill-opacity=".9" letter-spacing="4">PLACEHOLDER</text>
+  <text x="400" y="165" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="24" fill="#fff" fill-opacity=".75">Everest sarguzashti — 800 × 1000</text>
+</svg>
